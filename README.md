@@ -2,6 +2,8 @@
 
 BentoSpend is a modular, responsive expense and budget tracking web application built with **React (JavaScript)**, **Context API**, **useReducer**, and **Tailwind CSS v4**. Designed with a clean Bento-grid layout, it enables users to record, edit, delete, search, filter, and sort expenses in real time without page reloads.
 
+![BentoSpend UI](./public/assets/UI.png)
+
 ## Features
 
 - **Centralized State Management**: Powered by React `Context API` (`ExpenseContext` & `ExpenseDispatchContext`) and `useReducer` for predictable, immutable state updates.
