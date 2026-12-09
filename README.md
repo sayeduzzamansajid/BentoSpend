@@ -25,7 +25,7 @@ BentoSpend is a modular, responsive expense and budget tracking web application 
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/sayeduzzamansajid/BentoSpend.git
    cd BentoSpend
    ```
 
