@@ -4,9 +4,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#6B7280]">
         <p>© 2026 BentoSpend • Smart Expense Tracker</p>
         <div className="flex items-center gap-4">
-          <span>Design System: Bento Modular</span>
+          <span>Track spending</span>
           <span className="w-1 h-1 rounded-full bg-[#6B7280]" />
-          <span>React + Context API &amp; useReducer</span>
+          <span>Stay on budget</span>
         </div>
       </div>
     </footer>
